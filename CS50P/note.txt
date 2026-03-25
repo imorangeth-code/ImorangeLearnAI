@@ -1,0 +1,31 @@
+week 0 note : 
+    1 . First You can use """ this to comment mutiple line in python
+    2 . If you use the comma to pass mutiple argrument into a function
+        the program with automaticly create a space behind it so use a '+' if you want
+        to print combine string
+    3 . you can chain mutiple + together in the print function
+    4 . for the documentation doc.python.org
+    5 . for python string usually represent with str
+    6 . String in python have many function to use with it 
+    7 . str.strip() remove white space from string
+    8 . str.capitalize() only capitalize the first letter of the first word
+    9 . str.title() capitalize all the first letter of all the word
+    10 . you can stack . into string as much as you want
+    11 . the strip remove whitespace from the left and the right not between string
+    12 . the split return value into a sequnce of variable
+    13 . the argrument for split is for split on the character
+    14 . python have interactive mode though 😯 (just type python into terminal)
+    15 . the input function in python normally input as text
+    16 . you can put type in front to assgin it variable type
+    17 . this is how you f"{z:,}" print number with , to cut the number
+    18 . the f thingy in print it's called f string
+    19 . the function don't need to know the datatype of that parameter
+    20 . use this : and the line indetation after this will be inside the function
+    21 . u can have a defualt value for a function
+    22 . please make a function main()
+    23 . don't forget to put your variable into a function (scope)
+    24 . ** is raised to the power of
+    25 . pow is like the c++ counter part
+
+week 1 note :
+    1

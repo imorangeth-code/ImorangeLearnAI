@@ -36,4 +36,10 @@ week 1 note :
     5 . match is like the switch case in c++ and the default is change to case _
 
 week 2 note :
-    1 . 
+    1 . we are programer please just don't repeat your self
+    2 . is generally better to start counting from 0 in mnay scientific fields
+    3 . if you try to decide if your code is good think in extreme cases
+    4 . if the variable inside of for don't need to be require or to care about the value just name it _
+    5 . you can use string mutiplication to print mutiple string by * it
+    6 . you can create a inf loop by using while true and don't forget to break out from it
+    7 . the list is 0 indexed like the array in c++

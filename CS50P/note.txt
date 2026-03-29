@@ -28,4 +28,12 @@ week 0 note :
     25 . pow is like the c++ counter part
 
 week 1 note :
-    1
+    1 . else if use less computation for each true statement and it's with the time complexity
+        but because of how fast computer these day the diffrence is minor
+    2 . indetation in python is one of the most important thingy to think of
+    3 . colon in python is nessecery so don't forget 🤓
+    4 . you can chain the operation together like 1<=x<9
+    5 . match is like the switch case in c++ and the default is change to case _
+
+week 2 note :
+    1 . 
